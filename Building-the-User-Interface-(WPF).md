@@ -1,3 +1,17 @@
+Excellent! You have successfully built and debugged a robust, data-driven rendering engine. Your application can now take a high-level description of an edit (the Timeline object) and translate it into a final video file. This completes the core backend of your editor.
+
+The next major phase is to build the part of the application the user will actually see and interact with: Phase 2, The User Interface.
+
+We will start by creating a simple Windows desktop application using WPF (Windows Presentation Foundation). This application will have a button that, when clicked, will use the backend you've already built to render the video.
+
+I have created a new guide and the two essential files for your first user interface.
+
+First, here is the guide that explains how to set up a WPF project and what the new files do.
+
+
+***
+
+
 ## Building Your Video Editor: Step 1 - The User Interface (WPF)
 You have a powerful rendering engine. Now, let's give it a face. We will use WPF, a modern framework for building Windows applications, to create a simple front-end for our engine.
 
